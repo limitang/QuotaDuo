@@ -1,8 +1,37 @@
 # Quota Duo
 
-A macOS menu bar and floating card for comparing remaining AI subscriptions' quotas. Choose one or two sources, see reset times, and request a one-time notification when a quota recovers. The interface is in Simplified Chinese.
+在 Mac 菜单栏看 AI 额度，悬停查看还要多久重置。<br>
+Track one or two AI quotas and reset times in the macOS menu bar. Chinese interface.
 
-Quota Duo 是一款 macOS 菜单栏和桌面悬浮卡片工具。它展示一个或两个服务的剩余额度、可用的重置时间和最近同步状态。不同服务的百分比各自对应其提供的额度周期，不能直接换算为同样的 token 数量。
+**[下载 Mac 预览版 0.1.0 · DMG](https://github.com/limitang/QuotaDuo/raw/main/downloads/Quota-Duo-0.1.0-arm64.dmg)**　·　[SHA-256](downloads/Quota-Duo-0.1.0-arm64.dmg.sha256)　·　[更新记录](CHANGELOG.md)　·　[数据与权限](PRIVACY.md)
+
+仅适用于 Apple 芯片，最低 macOS 13。此预览版使用临时签名，未经 Apple 公证，系统可能阻止首次打开。也可以按下文从源码构建。
+
+<p align="center">
+  <img src="docs/duo.png" width="306" alt="Codex 和 Claude Code 的双项卡片，分别显示短周期和周额度">
+</p>
+
+| 想查看什么 | 怎么操作 |
+| --- | --- |
+| 还剩多少 | 看菜单栏中的服务简写和百分比。悬停查看详细卡片，移开即收起。 |
+| 什么时候恢复 | 查看进度条下方的重置信息。Codex 的蓝色重置次数可以点开查看，不会消耗次数。 |
+| 只看一项 | 在设置里把「显示位置 2」改成「不显示」，卡片会自动缩短。 |
+| 额度恢复后再继续 | 右键点击桌面卡片，选择「额度恢复提醒」，允许通知并保持应用运行。 |
+
+<details>
+<summary>查看动图 · 双项、单项和收起状态</summary>
+
+<img src="docs/modes.gif" width="360" alt="同一张卡片在双项、单项和收起状态之间切换">
+
+</details>
+
+图片由应用的 SwiftUI 界面使用示例数据渲染。各平台的百分比对应各自的额度周期，不能直接换算成相同的 token 数量。
+
+## 安装与首次启动
+
+打开 DMG，将 **Quota Duo** 拖到 **Applications**。如果已经有同名应用，请先保留原版本。启动后在菜单栏找到百分比，进入「设置…」选择服务。连接前请阅读[数据与权限](PRIVACY.md)，尤其是本机登录信息和命令行配置的使用方式。
+
+**Apple Silicon only · macOS 13+ · ad hoc signed, not notarized.** macOS may block launch. Review the source and build locally if preferred.
 
 ## Build locally / 本地构建
 
